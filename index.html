@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YOGESH. — Freelance Video Editor</title>
+  <meta name="description" content="Portfolio of Yogesh, freelance video editor specializing in Instagram Reels, YouTube Shorts, cinematic edits, color grading, sound design, and storytelling." />
+  <meta name="theme-color" content="#E5E5E5" />
+
+  <!-- Google Fonts: Inter, Archivo (125% width 900 weight for 3D PORTFOLIO), Material Symbols Outlined -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,900&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="page-shell">
+    <!-- Sticky Glassmorphic Navigation -->
+    <header class="site-header" id="site-header">
+      <div class="container nav-inner">
+        <a href="#top" class="brand-wordmark">YOGESH.</a>
+
+        <nav aria-label="Primary navigation" class="nav-desktop">
+          <a href="#work" class="nav-link">Work</a>
+          <a href="#skills" class="nav-link">Skills</a>
+          <a href="#about" class="nav-link">About</a>
+          <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+
+        <div class="nav-actions">
+          <a href="#contact" class="btn-pill btn-primary nav-cta">Book a Project</a>
+          <button
+            id="mobile-menu-btn"
+            type="button"
+            aria-label="Open navigation"
+            aria-expanded="false"
+            aria-controls="mobile-drawer"
+            class="icon-btn mobile-only-btn"
+          >
+            <span class="material-symbols-outlined">menu</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="main-content">
+      <!-- 1. HERO SECTION (Swiss Editorial Frame + 3D PORTFOLIO Box + Radial Wheel) -->
+      <section class="hero-outer container">
+        <div class="hero-frame">
+          <!-- Top Blueprint Crosshair Grid -->
+          <div class="crosshair-row" aria-hidden="true">
+            <span>+</span>
+            <span>+</span>
+            <span>+</span>
+            <span>+</span>
+          </div>
+
+          <!-- Top Registration Row -->
+          <div class="registration-row">
+            <div class="welcome-stack">
+              <span class="micro-label">WELCOME</span>
+              <span class="micro-label">TO MY</span>
+            </div>
+
+            <div class="hero-stats-pill tabular-nums">
+              <span>30+ PROJECTS &nbsp;•&nbsp; ~4 YEARS</span>
+            </div>
+
+            <div class="emblem-circle" aria-hidden="true">
+              <span class="material-symbols-outlined">visibility</span>
+            </div>
+          </div>
+
+          <!-- Kinetic Display Wordmark + Vertical Accent Column -->
+          <div class="hero-wordmark-stage">
+            <span class="edge-arrow edge-arrow-left" aria-hidden="true">&#9656;</span>
+            <span class="edge-arrow edge-arrow-right" aria-hidden="true">&#9666;</span>
+
+            <h1 class="sr-only">PORTFOLIO — YOGESH. Freelance Video Editor</h1>
+
+            <div class="scene" aria-hidden="true">
+              <div class="red-bar"></div>
+              <div class="box-row" id="boxRow"></div>
+            </div>
+          </div>
+
+          <!-- Bottom Blueprint Crosshair Grid -->
+          <div class="crosshair-row crosshair-row-bottom" aria-hidden="true">
+            <span>+</span>
+            <span>+</span>
+            <span>+</span>
+            <span>+</span>
+          </div>
+
+          <!-- Metadata Crosshair Row -->
+          <div class="metadata-row">
+            <span class="micro-label">YOGESH</span>
+            <span class="hero-tagline">Turning raw footage into stories worth watching.</span>
+            <span class="micro-label">VIDEO EDITOR</span>
+          </div>
+
+          <!-- Radial Wheel & Scroll-Expand Deck -->
+          <div class="wheel-section" id="wheelSection">
+            <div class="sticky-stage">
+              <div class="wheel-wrap" id="wheelWrap">
+                <!-- 8 orbiting video cards populated from PROJECTS in script.js -->
+
+                <!-- Bottom circular ME dial -->
+                <div class="center-dial" aria-hidden="true">
+                  <div class="dial-label">ME</div>
+                  <div class="dial-ring">
+                    <svg viewBox="0 0 200 200">
+                      <defs>
+                        <path
+                          id="circlePath"
+                          d="M 100, 100 m -74, 0 a 74,74 0 1,1 148,0 a 74,74 0 1,1 -148,0"
+                        />
+                      </defs>
+                      <text font-size="10.5" font-weight="700" fill="#666666" letter-spacing="4">
+                        <textPath href="#circlePath">
+                          PORTFOLIO • PORTFOLIO • PORTFOLIO • PORTFOLIO •
+                        </textPath>
+                      </text>
+                    </svg>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Primary CTAs -->
+          <div class="hero-ctas">
+            <a href="#work" class="btn-pill btn-primary btn-lg">Watch Selected Work</a>
+            <a href="#contact" class="btn-pill btn-secondary btn-lg">Get in Touch</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. SELECTED WORK / PORTFOLIO GALLERY -->
+      <section id="work" class="section-block container">
+        <div class="section-header-row">
+          <div class="section-title-group">
+            <span class="section-kicker">Selected Work</span>
+            <h2 class="headline-lg">Eight cuts shaped by rhythm.</h2>
+          </div>
+
+          <div class="work-controls">
+            <div role="tablist" aria-label="Portfolio categories" class="filter-tablist">
+              <button role="tab" type="button" data-filter="all" aria-selected="true" class="filter-tab is-active">All</button>
+              <button role="tab" type="button" data-filter="reels" aria-selected="false" class="filter-tab">Reels &amp; Shorts</button>
+              <button role="tab" type="button" data-filter="cinematic" aria-selected="false" class="filter-tab">Cinematic</button>
+              <button role="tab" type="button" data-filter="storytelling" aria-selected="false" class="filter-tab">Storytelling</button>
+            </div>
+
+            <div class="search-pill">
+              <span class="material-symbols-outlined search-pill-icon" aria-hidden="true">search</span>
+              <input type="search" id="work-search" placeholder="Filter by title..." aria-label="Search selected work" />
+            </div>
+          </div>
+        </div>
+
+        <!-- Skeleton Shimmer Placeholder Grid (shown on initial load & tab switch) -->
+        <div id="skeleton-grid" class="bento-portfolio-grid skeleton-grid" aria-hidden="true"></div>
+
+        <!-- Asymmetrical Bento / Editorial Grid for 8 Videos (populated from PROJECTS in script.js) -->
+        <div id="portfolio-grid" class="bento-portfolio-grid"></div>
+
+        <!-- Minimal Monochrome Empty State -->
+        <div id="empty-state" class="empty-state" hidden aria-live="polite">
+          <div class="empty-icon">
+            <span class="material-symbols-outlined">movie_off</span>
+          </div>
+          <h3 class="title-lg">No edits in this category yet</h3>
+          <p class="body-md">Try another filter tab or clear your search to view all 8 cuts.</p>
+          <button type="button" id="reset-filters-btn" class="btn-pill btn-primary">Show All Work</button>
+        </div>
+      </section>
+
+      <!-- 3. SERVICES & EDITING SKILLS (Minimal Bento Grid) -->
+      <section id="skills" class="section-block container">
+        <div class="section-header-row">
+          <div class="section-title-group">
+            <span class="section-kicker">Services &amp; Craft</span>
+            <h2 class="headline-lg">Precision across every frame.</h2>
+          </div>
+
+          <div class="tools-chip">
+            <span class="material-symbols-outlined" aria-hidden="true">movie_edit</span>
+            <span>Tools: CapCut • VN</span>
+          </div>
+        </div>
+
+        <div class="skills-bento-grid">
+          <article class="bento-card col-span-7">
+            <span class="material-symbols-outlined bento-icon" aria-hidden="true">bolt</span>
+            <div class="bento-copy">
+              <h3 class="title-lg">Instagram Reels &amp; YouTube Shorts</h3>
+              <p class="body-md">Hook-first vertical pacing, clean motion typography, and retention-focused cuts built for modern feeds.</p>
+            </div>
+          </article>
+
+          <article class="bento-card col-span-5">
+            <span class="material-symbols-outlined bento-icon" aria-hidden="true">movie</span>
+            <div class="bento-copy">
+              <h3 class="title-lg">Cinematic Video Editing</h3>
+              <p class="body-md">Deliberate scene rhythm, seamless match cuts, and atmospheric widescreen flow.</p>
+            </div>
+          </article>
+
+          <article class="bento-card col-span-4">
+            <span class="material-symbols-outlined bento-icon" aria-hidden="true">auto_stories</span>
+            <div class="bento-copy">
+              <h3 class="title-lg">Storytelling &amp; Motivational Content</h3>
+              <p class="body-md">Emotional arc building that turns spoken word and raw clips into memorable narratives.</p>
+            </div>
+          </article>
+
+          <article class="bento-card col-span-4">
+            <span class="material-symbols-outlined bento-icon" aria-hidden="true">contrast</span>
+            <div class="bento-copy">
+              <h3 class="title-lg">Color Grading</h3>
+              <p class="body-md">Consistent tonal mood, clean skin tones, and high-contrast monochrome or filmic looks.</p>
+            </div>
+          </article>
+
+          <article class="bento-card col-span-4">
+            <span class="material-symbols-outlined bento-icon" aria-hidden="true">graphic_eq</span>
+            <div class="bento-copy">
+              <h3 class="title-lg">Sound Design</h3>
+              <p class="body-md">Layered foley, risers, subtle ambience, and beat-locked transitions that give edits weight.</p>
+            </div>
+          </article>
+
+          <article class="bento-card bento-card-wide col-span-12">
+            <div class="bento-wide-left">
+              <span class="material-symbols-outlined bento-icon" aria-hidden="true">share</span>
+              <div class="bento-copy">
+                <h3 class="title-lg">Social Media Content Editing</h3>
+                <p class="body-md">End-to-end packaging for creators and brands across YouTube, Instagram, and short-form channels.</p>
+              </div>
+            </div>
+            <span class="delivery-badge">9:16 &amp; 16:9 Delivery</span>
+          </article>
+        </div>
+      </section>
+
+      <!-- 4. ABOUT & JOURNEY -->
+      <section id="about" class="section-block container">
+        <div class="about-grid">
+          <div class="about-portrait-col">
+            <div class="portrait-frame">
+              <img src="assets/yogesh_portrait.jpg" alt="Minimal black and white studio portrait of Yogesh" loading="lazy" />
+            </div>
+          </div>
+
+          <div class="about-content-col">
+            <div class="about-header">
+              <span class="section-kicker">About &amp; Journey</span>
+              <h2 class="headline-lg">Self-taught craft. Story-first discipline.</h2>
+              <p class="body-lg">
+                I'm Yogesh—a freelance video editor obsessed with how timing, silence, and sound shape how a viewer feels. Every cut is a deliberate choice to hold attention without noise.
+              </p>
+            </div>
+
+            <div class="about-stats-grid">
+              <div class="about-stat">
+                <span class="headline-md tabular-nums">30+</span>
+                <p class="body-md">Professional projects completed across creators and brands.</p>
+              </div>
+              <div class="about-stat">
+                <span class="headline-md tabular-nums">~4 Years</span>
+                <p class="body-md">Hands-on YouTube &amp; Instagram content creation experience.</p>
+              </div>
+              <div class="about-stat">
+                <span class="title-md">Pacing, Mood &amp; Retention</span>
+                <p class="body-sm">Focused on holding viewer attention through rhythm and atmosphere.</p>
+              </div>
+              <div class="about-stat">
+                <span class="title-md">Self-Taught &amp; Evolving</span>
+                <p class="body-sm">Constantly refining craft through daily practice and storytelling.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. CONTACT & BOOKING -->
+      <section id="contact" class="section-block container">
+        <div class="contact-card">
+          <div class="contact-header">
+            <span class="section-kicker">Book a Project</span>
+            <h2 class="headline-lg">Have raw footage? Let's turn it into a story.</h2>
+          </div>
+
+          <div class="contact-pills">
+            <a
+              href="https://wa.me/917404866117"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-pill btn-primary btn-lg"
+            >
+              <span class="material-symbols-outlined" aria-hidden="true">chat_bubble</span>
+              <span>Chat on WhatsApp</span>
+            </a>
+
+            <a href="mailto:yk481348@gmail.com" class="btn-pill btn-secondary btn-lg">
+              <span class="material-symbols-outlined" aria-hidden="true">mail</span>
+              <span>yk481348@gmail.com</span>
+            </a>
+
+            <a
+              href="https://instagram.com/yogesh_sirsawala"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-pill btn-secondary btn-lg"
+            >
+              <span class="material-symbols-outlined" aria-hidden="true">photo_camera</span>
+              <span>@yogesh_sirsawala</span>
+            </a>
+          </div>
+
+          <!-- Minimal Inline-Validated Booking Form -->
+          <form class="booking-form" id="booking-form" novalidate>
+            <div class="form-row">
+              <div class="form-field">
+                <label for="field-name">Your Name</label>
+                <input type="text" id="field-name" name="name" placeholder="e.g. Aarav Sharma" autocomplete="name" required />
+                <span class="field-error" id="error-name" role="alert"></span>
+              </div>
+              <div class="form-field">
+                <label for="field-email">Email Address</label>
+                <input type="email" id="field-email" name="email" placeholder="you@example.com" autocomplete="email" required />
+                <span class="field-error" id="error-email" role="alert"></span>
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="field-type">Project Type</label>
+              <div class="select-wrap">
+                <select id="field-type" name="projectType" required>
+                  <option value="">Select an edit style...</option>
+                  <option value="Reels & Shorts">Instagram Reels &amp; YouTube Shorts</option>
+                  <option value="Cinematic Edit">Cinematic Video Edit</option>
+                  <option value="Storytelling">Storytelling / Mini-Doc</option>
+                  <option value="Motivational">Motivational Content</option>
+                  <option value="Monthly Retainer">Ongoing Creator Retainer</option>
+                </select>
+                <span class="material-symbols-outlined select-chevron" aria-hidden="true">expand_more</span>
+              </div>
+              <span class="field-error" id="error-type" role="alert"></span>
+            </div>
+
+            <div class="form-field">
+              <label for="field-message">Project Brief</label>
+              <textarea id="field-message" name="message" rows="3" placeholder="Share your footage length, target platform, and deadline..." required></textarea>
+              <span class="field-error" id="error-message" role="alert"></span>
+            </div>
+
+            <button type="submit" class="btn-pill btn-primary btn-lg btn-submit" id="submit-btn" data-state="idle">
+              <span class="btn-label-idle">
+                <span>Send Inquiry</span>
+                <span class="material-symbols-outlined" aria-hidden="true">arrow_outward</span>
+              </span>
+              <span class="btn-label-sending" aria-hidden="true">
+                <span class="spinner"></span>
+                <span>Sending...</span>
+              </span>
+              <span class="btn-label-sent" aria-hidden="true">
+                <span class="material-symbols-outlined" aria-hidden="true">check</span>
+                <span>Message Sent</span>
+              </span>
+            </button>
+            <p class="form-status-note" id="form-status-note" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- Minimal Footer Bar -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <span class="body-sm">&copy; 2026 Yogesh. All rights reserved.</span>
+        <span class="body-sm tabular-nums">WhatsApp: +91 7404866117</span>
+      </div>
+    </footer>
+
+    <!-- Video Preview Modal -->
+    <dialog id="preview-modal" aria-labelledby="modal-title" aria-describedby="modal-desc modal-body" class="preview-dialog">
+      <header class="modal-header">
+        <div>
+          <h2 id="modal-title" class="title-lg">Project Title</h2>
+          <p id="modal-desc" class="body-sm tabular-nums">Category • 00:00</p>
+        </div>
+        <button id="modal-close-btn" type="button" aria-label="Close dialog" class="icon-btn">
+          <span class="material-symbols-outlined">close</span>
+        </button>
+      </header>
+
+      <div id="modal-body" class="modal-body">
+        <div class="modal-video-frame" id="modal-video-frame">
+          <!-- Populated dynamically with <video controls autoplay playsinline> or YouTube/Drive/Vimeo <iframe> -->
+        </div>
+        <p id="modal-notes" class="body-md">Edit breakdown and pacing notes.</p>
+      </div>
+
+      <footer class="modal-footer">
+        <a id="modal-external-btn" href="#" target="_blank" rel="noopener noreferrer" class="btn-pill btn-secondary" hidden>Open Link</a>
+        <button id="modal-dismiss-btn" type="button" class="btn-pill btn-secondary">Close</button>
+        <a id="modal-book-btn" href="#contact" class="btn-pill btn-primary">Book Similar Edit</a>
+      </footer>
+    </dialog>
+
+    <!-- Mobile Navigation Drawer -->
+    <dialog id="mobile-drawer" aria-label="Mobile navigation" class="mobile-dialog">
+      <div class="drawer-head">
+        <span class="brand-wordmark">YOGESH.</span>
+        <button id="drawer-close-btn" type="button" aria-label="Close navigation" class="icon-btn">
+          <span class="material-symbols-outlined">close</span>
+        </button>
+      </div>
+      <nav class="drawer-nav">
+        <a href="#work" class="drawer-link">Work</a>
+        <a href="#skills" class="drawer-link">Skills</a>
+        <a href="#about" class="drawer-link">About</a>
+        <a href="#contact" class="drawer-link">Contact</a>
+      </nav>
+    </dialog>
+  </div>
+</body>
+</html>
